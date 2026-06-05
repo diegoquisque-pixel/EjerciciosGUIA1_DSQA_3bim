@@ -1,0 +1,27 @@
+import pyfiglet
+from colorama import init, Fore, Back, Style
+
+init()
+
+# Alonzo = Amarillo
+titulo = pyfiglet.figlet_format("ALONZO")
+print(titulo)
+print(Fore.YELLOW + titulo + Style.RESET_ALL)
+print(Fore.LIGHTGREEN_EX + "Texto en color ")
+print("😹😹")
+
+# DIEGO QUISQUE
+# Ejercicios de Listas
+
+lista1 = []
+lista2 = []
+# Recorro la lista1 y leo cada elemento por teclado.
+for indice in range(1, 6):
+    lista1.append(input("Dame la cadena %d:" % indice))
+
+# Copio la lista1 en la lista2 en orden inverso
+lista2 = lista1[::-1]
+
+# Recorro el vector2 para mostrarlo
+for cadena in lista2:
+    print(cadena)
